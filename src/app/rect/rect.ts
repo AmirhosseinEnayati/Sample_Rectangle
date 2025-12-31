@@ -1,4 +1,4 @@
-import { Component, Input, Output } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-rect',
@@ -8,6 +8,7 @@ import { Component, Input, Output } from '@angular/core';
   styleUrl: './rect.css',
 })
 export class RectComponent {
+@Input({ required: true }) size!: { width: string; height: string };
  
 
   onReset() {
